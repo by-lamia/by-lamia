@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 137 44" width="137" height="44" role="img" aria-label="Portfolio">
+<rect x="1" y="1" width="135" height="42" rx="12" fill="#1b1636" stroke="#b9a3ff" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(18,12)" fill="none" stroke="#e3d8ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8.5"/><path d="M1.5 10h17M10 1.5c3 3 3 14 0 17M10 1.5c-3 3-3 14 0 17"/></g>
+<text x="48" y="27" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#e3d8ff">Portfolio</text></svg>

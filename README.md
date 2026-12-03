@@ -33,9 +33,9 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/cards/thesis.svg" width="100%" alt="Stroke lesion segmentation, academic research" />
+      <a href="https://github.com/by-lamia/stroke-lesion-global-attention"><img src="assets/cards/thesis.svg" width="100%" alt="Stroke lesion segmentation, academic research" /></a>
       <p align="center">
-        <a href="#thesis"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+        <a href="https://github.com/by-lamia/stroke-lesion-global-attention"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
       </p>
     </td>
   </tr>
@@ -69,10 +69,10 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
 <summary><b>Stroke lesion segmentation</b> &nbsp;·&nbsp; academic research</summary>
 <br>
 
-- **Title:** *A Systematic Study of the Behaviour and Contribution of Global Attention Mechanisms in Tiled 3D Convolutional Neural Networks for Stroke Lesion Segmentation*
-- Brain MRI volumes are too big to process whole, so the model works on **3D tiles**. The question: does letting tiles "talk" to each other through global attention help find stroke lesions?
-- Ran **seven model versions plus ablation studies** on the ISLES 2022 dataset.
-- Caught and fixed a validation bug along the way, and studied a stubborn gap between validation and test scores instead of hiding it.
+- **Title:** *Behaviour and Contribution of Global Attention Mechanisms in Tiled 3D Convolutional Neural Networks for Stroke Lesion Segmentation*
+- Brain MRI scans are too big for GPU memory, so the network works on **3D tiles**. The question: does global attention, inside a tile or across tiles, really help find stroke lesions?
+- Built **five design generations** on one small 3D U-Net, each tested against a **parameter-matched control** on ISLES 2022 and ISLES 2026.
+- Context from other tiles changed Dice by only **−0.0049 to +0.0022**. The real gains came from a convolution over neighbouring tiles (+0.0238 in 7 of 7 folds) and global context blocks at every stage (+0.0137 in 7 of 7 folds).
 
 </details>
 
