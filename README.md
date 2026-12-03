@@ -1,16 +1,118 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Lamia Rouf — CSE at BRAC University, Project Management Associate at AdPlay Technology" />
+</p>
 
-<!--
-**by-lamia/by-lamia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://moodly-bd.netlify.app"><img src="assets/buttons/moodly-live.svg" height="40" alt="Try Moodly" /></a>
+  <a href="https://www.linkedin.com/in/lamia-rouf-686bb7339"><img src="assets/buttons/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:lamia.rouf@g.bracu.ac.bd"><img src="assets/buttons/email.svg" height="40" alt="Email" /></a>
+  <a href="https://lamia-rouf.netlify.app/"><img src="assets/buttons/portfolio.svg" height="40" alt="Portfolio" /></a>
+</p>
 
-Here are some ideas to get you started:
+<h2><img src="assets/icons/about.svg" width="26" align="top" />&nbsp; About me</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm **Lamia**, a Computer Science & Engineering student at **BRAC University** in Dhaka, Bangladesh.
+
+I like building things people actually enjoy using: interfaces that feel like games, tools that solve problems close to home, and research that asks honest questions. My work sits where **product thinking, design and code** meet.
+
+I work as a **Project Management Associate at AdPlay Technology**, across the IT and business teams on games, campaigns and ad tech, and as a **Strategic Planner at Kahini Studios**. Before that I did content research and scripting for a Bengali podcast, so I care about the story as much as the stack.
+
+<h2><img src="assets/icons/now.svg" width="26" align="top" />&nbsp; Right now</h2>
+
+<p align="center"><img src="assets/now.svg" width="100%" alt="Currently: KochuriScan research, PM work at AdPlay, upgrading Moodly" /></p>
+
+<h2><img src="assets/icons/projects.svg" width="26" align="top" />&nbsp; Featured work</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/by-lamia/Moodly-BD"><img src="assets/cards/moodly.svg" width="100%" alt="Moodly" /></a>
+      <p align="center">
+        <a href="https://moodly-bd.netlify.app"><img src="assets/buttons/view-live.svg" height="36" alt="Live site" /></a>
+        <a href="https://github.com/by-lamia/Moodly-BD"><img src="assets/buttons/showcase.svg" height="36" alt="Showcase" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/cards/thesis.svg" width="100%" alt="Stroke lesion segmentation, academic research" />
+      <p align="center">
+        <a href="#thesis"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/cards/kochuriscan.svg" width="100%" alt="KochuriScan" />
+      <p align="center">
+        <a href="#kochuriscan"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/cards/real-or-fake.svg" width="100%" alt="Real or Fake? product checker" />
+      <p align="center"><sub>Coming soon</sub></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Moodly</b> &nbsp;·&nbsp; how it works</summary>
+<br>
+
+- Pick how you feel and Moodly suggests music and movies that fit the mood.
+- Songs play **inside the site**, so you never get thrown out to another app.
+- Three hand-designed themes: **Neon Arcade**, **Starry Night** and **Cat Café**, with game-like buttons and animations.
+- I did all of it: UI/UX, front-end and API setup. It's live on Netlify and was recognised by BRAC University.
+- The code is private so the design stays original. The public [showcase repo](https://github.com/by-lamia/Moodly-BD) has screenshots and details.
+
+</details>
+
+<details id="thesis">
+<summary><b>Stroke lesion segmentation</b> &nbsp;·&nbsp; academic research</summary>
+<br>
+
+- **Title:** *A Systematic Study of the Behaviour and Contribution of Global Attention Mechanisms in Tiled 3D Convolutional Neural Networks for Stroke Lesion Segmentation*
+- Brain MRI volumes are too big to process whole, so the model works on **3D tiles**. The question: does letting tiles "talk" to each other through global attention help find stroke lesions?
+- Ran **seven model versions plus ablation studies** on the ISLES 2022 dataset.
+- Caught and fixed a validation bug along the way, and studied a stubborn gap between validation and test scores instead of hiding it.
+
+</details>
+
+<details id="kochuriscan">
+<summary><b>KochuriScan</b> &nbsp;·&nbsp; how it works</summary>
+<br>
+
+- Pulls **Sentinel-2** and **Sentinel-1 SAR** imagery through Google Earth Engine every 2–3 days.
+- Uses vegetation and water indices (NDAVI, NDWI, NDRE) to map water hyacinth (*kochuri pana*) mats and estimate their decay stage.
+- Rotting mats drain oxygen from the water, so the dashboard flags **hypoxia risk** before fish start dying.
+- Planned stack: Python worker, PostgreSQL + PostGIS, Express.js, React + Mapbox GL.
+
+</details>
+
+<h2><img src="assets/icons/stack.svg" width="26" align="top" />&nbsp; Tech stack</h2>
+
+<p><b>Languages</b><br>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark" alt="Python, C, C++, Java, JavaScript, HTML, CSS" />
+</p>
+
+<p><b>Web &amp; data</b><br>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,netlify&theme=dark" alt="React, Node.js, Express, PostgreSQL, Netlify" />
+</p>
+
+<p><b>AI / ML &amp; tools</b><br>
+<img src="https://skillicons.dev/icons?i=pytorch,figma,git,github,vscode,linux&theme=dark" alt="PyTorch, Figma, Git, GitHub, VS Code, Linux" />
+</p>
+
+<h2><img src="assets/icons/toolbox.svg" width="26" align="top" />&nbsp; Beyond code</h2>
+
+<p align="center"><img src="assets/beyond-code.svg" width="100%" alt="Project management, BRD and spec writing, UI/UX design, game design and prize plans, Google Ads and Measurement, video editing, podcast research and scripts, data reporting" /></p>
+
+<h2><img src="assets/icons/contact.svg" width="26" align="top" />&nbsp; Let's talk</h2>
+
+Open to internships, product and project roles, and collaborations on things that help people in Bangladesh and beyond.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lamia-rouf-686bb7339"><img src="assets/buttons/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:lamia.rouf@g.bracu.ac.bd"><img src="assets/buttons/email.svg" height="40" alt="Email" /></a>
+  <a href="https://lamia-rouf.netlify.app/"><img src="assets/buttons/portfolio.svg" height="40" alt="Portfolio" /></a>
+</p>
+
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for drifting by" /></p>
