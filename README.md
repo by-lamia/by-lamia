@@ -89,17 +89,7 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
 
 <h2><img src="assets/icons/stack.svg" width="26" align="top" />&nbsp; Tech stack</h2>
 
-<p><b>Languages</b><br>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark" alt="Python, C, C++, Java, JavaScript, HTML, CSS" />
-</p>
-
-<p><b>Web &amp; data</b><br>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,netlify&theme=dark" alt="React, Node.js, Express, PostgreSQL, Netlify" />
-</p>
-
-<p><b>AI / ML &amp; tools</b><br>
-<img src="https://skillicons.dev/icons?i=pytorch,figma,git,github,vscode,linux&theme=dark" alt="PyTorch, Figma, Git, GitHub, VS Code, Linux" />
-</p>
+<p align="center"><img src="assets/tech-stack.svg" width="100%" alt="Programming: Python, C++, HTML, CSS. Web and hosting: Next.js, Vercel, Netlify, VS Code. Design and editing: Figma, Canva Pro, CapCut, InShot, Snapseed. Office: MS Word, Excel, PowerPoint." /></p>
 
 <h2><img src="assets/icons/toolbox.svg" width="26" align="top" />&nbsp; Beyond code</h2>
 
