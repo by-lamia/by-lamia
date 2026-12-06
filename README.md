@@ -51,6 +51,15 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
       <p align="center"><sub>Coming soon</sub></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/cards/kaaba.svg" width="50%" alt="Al-Kaaba: Day and Night, interactive 3D" /></a>
+      <p align="center">
+        <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/buttons/view-live.svg" height="36" alt="Live site" /></a>
+        <a href="#kaaba"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -84,6 +93,18 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
 - Uses vegetation and water indices (NDAVI, NDWI, NDRE) to map water hyacinth (*kochuri pana*) mats and estimate their decay stage.
 - Rotting mats drain oxygen from the water, so the dashboard flags **hypoxia risk** before fish start dying.
 - Planned stack: Python worker, PostgreSQL + PostGIS, Express.js, React + Mapbox GL.
+
+</details>
+
+<details id="kaaba">
+<summary><b>Al-Kaaba: Day and Night</b> &nbsp;·&nbsp; how it works</summary>
+<br>
+
+- An interactive 3D scene of the Kaaba and Masjid al-Haram that runs in any browser. Drag to walk all the way around it.
+- Switch between **daylight** (sun, clouds, pigeons, long shadow) and **night** (stars, crescent moon, glowing lanterns). It opens in day or night based on your clock.
+- I put myself in the scene as a pilgrim in a pink hijab. A small tracker counts my **7 rounds of tawaf**, and everyone raises a hand at the Black Stone.
+- No 3D engine and no library: one `index.html` on a single canvas, with my own 3D projection, back-face culling and depth sorting.
+- [Try it live](https://by-lamia.github.io/al-kaaba-day-night/) &nbsp;·&nbsp; [Code](https://github.com/by-lamia/al-kaaba-day-night)
 
 </details>
 
