@@ -41,6 +41,22 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/cards/kaaba.svg" width="100%" alt="Al-Kaaba: Day and Night, interactive 3D" /></a>
+      <p align="center">
+        <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/buttons/view-live.svg" height="36" alt="Live site" /></a>
+        <a href="#kaaba"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/by-lamia/starry-seasons"><img src="assets/cards/starry-seasons.svg" width="100%" alt="Starry Seasons, Van Gogh style generative art in Python" /></a>
+      <p align="center">
+        <a href="https://github.com/by-lamia/starry-seasons"><img src="assets/buttons/view-code.svg" height="36" alt="View code" /></a>
+        <a href="#starry-seasons"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="assets/cards/kochuriscan.svg" width="100%" alt="KochuriScan" />
       <p align="center">
         <a href="#kochuriscan"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
@@ -49,15 +65,6 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
     <td width="50%" valign="top">
       <img src="assets/cards/real-or-fake.svg" width="100%" alt="Real or Fake? product checker" />
       <p align="center"><sub>Coming soon</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/cards/kaaba.svg" width="50%" alt="Al-Kaaba: Day and Night, interactive 3D" /></a>
-      <p align="center">
-        <a href="https://by-lamia.github.io/al-kaaba-day-night/"><img src="assets/buttons/view-live.svg" height="36" alt="Live site" /></a>
-        <a href="#kaaba"><img src="assets/buttons/details.svg" height="36" alt="Read more" /></a>
-      </p>
     </td>
   </tr>
 </table>
@@ -85,17 +92,6 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
 
 </details>
 
-<details id="kochuriscan">
-<summary><b>KochuriScan</b> &nbsp;·&nbsp; how it works</summary>
-<br>
-
-- Pulls **Sentinel-2** and **Sentinel-1 SAR** imagery through Google Earth Engine every 2–3 days.
-- Uses vegetation and water indices (NDAVI, NDWI, NDRE) to map water hyacinth (*kochuri pana*) mats and estimate their decay stage.
-- Rotting mats drain oxygen from the water, so the dashboard flags **hypoxia risk** before fish start dying.
-- Planned stack: Python worker, PostgreSQL + PostGIS, Express.js, React + Mapbox GL.
-
-</details>
-
 <details id="kaaba">
 <summary><b>Al-Kaaba: Day and Night</b> &nbsp;·&nbsp; how it works</summary>
 <br>
@@ -105,6 +101,30 @@ I work as a **Project Management Associate at AdPlay Technology**, across the IT
 - I put myself in the scene as a pilgrim in a pink hijab. A small tracker counts my **7 rounds of tawaf**, and everyone raises a hand at the Black Stone.
 - No 3D engine and no library: one `index.html` on a single canvas, with my own 3D projection, back-face culling and depth sorting.
 - [Try it live](https://by-lamia.github.io/al-kaaba-day-night/) &nbsp;·&nbsp; [Code](https://github.com/by-lamia/al-kaaba-day-night)
+
+</details>
+
+<details id="starry-seasons">
+<summary><b>Starry Seasons</b> &nbsp;·&nbsp; how it works</summary>
+<br>
+
+- A Van Gogh style landscape that paints itself through a year: summer wheat, autumn furrows, winter snow and a starry night.
+- Everything is code. No images or drawing tools, just about **34,000 brush strokes a frame**, each placed, coloured and turned by Python.
+- The strokes follow **flow fields**: the sky drifts round swirling vortices, the cypress rises in curling flames, and the wheat sways in one long wave of wind.
+- Each season has its own life: crows and poppies, falling leaves, snow with chimney smoke, and stars with fireflies.
+- The video shows the painting beside its own code, scrolling to the part that is drawing each season.
+- [Code and video](https://github.com/by-lamia/starry-seasons)
+
+</details>
+
+<details id="kochuriscan">
+<summary><b>KochuriScan</b> &nbsp;·&nbsp; how it works</summary>
+<br>
+
+- Pulls **Sentinel-2** and **Sentinel-1 SAR** imagery through Google Earth Engine every 2–3 days.
+- Uses vegetation and water indices (NDAVI, NDWI, NDRE) to map water hyacinth (*kochuri pana*) mats and estimate their decay stage.
+- Rotting mats drain oxygen from the water, so the dashboard flags **hypoxia risk** before fish start dying.
+- Planned stack: Python worker, PostgreSQL + PostGIS, Express.js, React + Mapbox GL.
 
 </details>
 

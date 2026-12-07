@@ -67,7 +67,7 @@
 <text x="26" y="18.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#ff9ec9">TAWAF · 7/7</text></g>
 </g>
 <rect x="18" y="16" width="104" height="24" rx="6" fill="#0f0c24" fill-opacity=".7" stroke="#b9a3ff" stroke-opacity=".5"/>
-<text x="70" y="32.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e3d8ff" letter-spacing="1">PROJECT / 05</text>
+<text x="70" y="32.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#e3d8ff" letter-spacing="1">PROJECT / 03</text>
 <rect x="521" y="16" width="61" height="24" rx="12" fill="#0f0c24" fill-opacity=".7" stroke="#5fbf8f" stroke-opacity=".7"/>
 <circle cx="535" cy="28" r="3.5" fill="#5fbf8f"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
 <text x="572" y="32.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5fbf8f" letter-spacing="1">LIVE</text>
